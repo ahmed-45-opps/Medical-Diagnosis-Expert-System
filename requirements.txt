@@ -1,0 +1,19 @@
+# Medical Diagnosis Expert System Requirements
+# Python 3.7+
+
+# GUI Framework (built-in with Python, but listed for clarity)
+# tkinter (included with Python installation)
+
+# Optional packages for enhanced functionality
+numpy>=1.19.0          # Numerical computing for KBANN
+scipy>=1.5.0           # Scientific computing
+scikit-learn>=0.23.0   # Machine learning utilities
+pandas>=1.1.0          # Data manipulation
+matplotlib>=3.3.0      # Plotting and visualization
+seaborn>=0.11.0        # Statistical visualization
+pytz>=2020.1           # Timezone handling
+python-dateutil>=2.8.1 # Date utilities
+json5>=0.9.0           # JSON parsing
+
+# Optional: CLIPS Python API (if available)
+# clips                  # CLIPS API for Python (check https://clipsrules.net/)
